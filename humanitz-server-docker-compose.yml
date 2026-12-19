@@ -12,7 +12,7 @@
 # into the volume below on the first start and brought up to date on starts
 # after it. HumanitZ patches arrive through scripts/refresh.sh.
 x-images:
-  humanitz-server: &humanitz-server-image ${HUMANITZ_SERVER_IMAGE_TAG:-gameservermanagers/gameserver:${HUMANITZ_SERVER_IMAGE_VERSION:-hz@sha256:9a55979ebda1f8eb8389aa1cf1c75e3f8b7b6320e616921fd95e914bf318428e}}
+  humanitz-server: &humanitz-server-image ${HUMANITZ_SERVER_IMAGE_TAG:-gameservermanagers/gameserver:${HUMANITZ_SERVER_IMAGE_VERSION:-hz@sha256:f9ec3c5027c3d55085017af53baafe10e67d003d98f0af6599e5bd9efd6ff5ac}}
 
 services:
   humanitz-server:
