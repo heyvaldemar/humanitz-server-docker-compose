@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.3.8] - 2026-12-26
+
 ### Security
 
 - **`gameservermanagers/gameserver:hz` was rebuilt upstream**; the pin moved from `sha256:f9ec3c5027c3…` to `sha256:d2a44b223282…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -172,7 +176,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **The world file is `Save_DedicatedSave.sav` with this template's settings**, not the `Save_DedicatedSaveMP.sav` the source server writes under other settings. The first real-server run failed its post-restore check on that name; the scripts already matched any `Save_*.sav`, which is why the byte-for-byte restore itself had passed.
 - **A crontab check that could pass for the wrong reason.** The first version passed on any answer without LinuxGSM's update line, an empty one from a failed `docker exec` included. Only "no crontab for linuxgsm", or a crontab read cleanly without that line, passes now.
 
-[Unreleased]: https://github.com/heyvaldemar/humanitz-server-docker-compose/compare/v1.3.7...HEAD
+[Unreleased]: https://github.com/heyvaldemar/humanitz-server-docker-compose/compare/v1.3.8...HEAD
+[1.3.8]: https://github.com/heyvaldemar/humanitz-server-docker-compose/compare/v1.3.7...v1.3.8
 [1.3.7]: https://github.com/heyvaldemar/humanitz-server-docker-compose/compare/v1.3.6...v1.3.7
 [1.3.6]: https://github.com/heyvaldemar/humanitz-server-docker-compose/compare/v1.3.5...v1.3.6
 [1.3.5]: https://github.com/heyvaldemar/humanitz-server-docker-compose/compare/v1.3.4...v1.3.5
